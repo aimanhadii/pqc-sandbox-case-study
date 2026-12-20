@@ -2,7 +2,7 @@
 
 **A web system I developed during my internship at Pusat Teknologi dan Pengurusan Kriptologi Malaysia (PTPKM), March – September 2026**
 
-🟢 **Live:** [pqcsandbox-ptpkm.upm.edu.my](https://pqcsandbox-ptpkm.upm.edu.my/)
+🟢 **Live:** [pqcsandbox-ptpkm.upm.edu.my](https://pqcsandbox-ptpkm.upm.edu.my/) (access is limited to the UPM network or VPN, so the link may not open from outside)
 
 > 🔒 This system belongs to PTPKM. The source code, internal design, and data are confidential and are not shared here. This page gives only a general overview of my role.
 
